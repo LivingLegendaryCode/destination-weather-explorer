@@ -1,0 +1,26 @@
+{
+  "name": "destination-weather-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "api": "node --env-file-if-exists=.env server/index.js",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "vue": "^3.4.15",
+    "vue-router": "^4.2.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "vite": "^5.4.21"
+  }
+}
